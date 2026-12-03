@@ -1,0 +1,10 @@
+{
+  "schema": [
+    "public",
+    "internal",
+    "confidential"
+  ],
+  "used": [
+    "internal"
+  ]
+}
